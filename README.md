@@ -1,6 +1,5 @@
 # Cub_Designs
 Links to all designs featured in (cite paper)
-
 ASMI CUB: 
 <br>
 <br>
@@ -13,7 +12,7 @@ UV-Vis CUB:
 Photocuring CUB:
 <br>
 <br>
-POLAR CUB: 
+POLAR CUB: [Polar Bear repository](https://github.com/BU-KABlab/polar-bear)
 <br>
 <br>
 Raman CUB: 
